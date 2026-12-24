@@ -1,0 +1,613 @@
+order_id,date,product,city,qty,price
+1095,2026-01-09,Calculator,Pune,1,685
+1351,2026-01-06,Notebook,Kochi,2,58
+1165,2026-02-22,Earphones,Pune,4,471
+1298,2026-06-13,Geometry box,Bengaluru,5,117
+1294,2026-06-14,Lunch box,Kochi,4,290
+1425,2026-06-11,Pen pack,Chennai,2,39
+1024,2026-04-20,Geometry box,Kochi,1,131
+1504,2026-02-25,Lunch box,Kochi,1,292
+1016,2026-03-09,Water bottle,Hyderabad,1,248
+1575,2026-01-25,Geometry box,Pune,5,130
+1344,2026-03-12,Pen pack,Pune,2,37
+1520,2026-03-29,Earphones,Chennai,4,414
+1304,2026-03-19,Lunch box,Kochi,3,279
+1007,2026-03-13,Pen pack,Hyderabad,3,44
+1231,2026-05-06,Notebook,Bengaluru,5,55
+1330,2026-02-01,Earphones,Hyderabad,7,
+1133,2026-06-21,Lunch box,Pune,7,327
+1483,2026-01-14,Water bottle,Bengaluru,2,226
+1234,2026-01-07,Notebook,Bengaluru,2,63
+1235,2026-02-20,Backpack,Hyderabad,3,867
+1393,2026-01-30,Notebook,Hyderabad,1,66
+1414,2026-06-20,Lunch box,Bengaluru,6,280
+1287,2026-01-08,Water bottle,Pune,1,238
+1320,2026-03-21,Backpack,Pune,7,913
+1585,2026-05-19,Notebook,Kochi,3,56
+1104,2026-01-16,Pen pack,Hyderabad,1,36
+1099,2026-06-14,Calculator,Bengaluru,6,654
+1500,2026-06-15,Backpack,Hyderabad,4,913
+1145,2026-02-24,Geometry box,Kochi,2,126
+1561,2026-04-20,Pen pack,Chennai,4,36
+1157,2026-04-18,Pen pack,Bengaluru,4,38
+1470,2026-02-05,Geometry box,Chennai,3,126
+1540,2026-03-30,Geometry box,Chennai,4,131
+1174,2026-03-11,Notebook,Chennai,1,60
+1427,2026-05-24,Backpack,Kochi,7,811
+1455,2026-06-05,Geometry box,Bengaluru,4,
+1332,2026-03-21,Notebook,Kochi,6,55
+1040,2026-06-19,Backpack,Pune,4,936
+1350,2026-04-24,Water bottle,Pune,4,
+1497,2026-03-20,Backpack,Hyderabad,2,932
+1021,2026-01-22,Backpack,Bengaluru,1,928
+1492,2026-02-25,Geometry box,Kochi,3,118
+1191,2026-05-02,Pen pack,Hyderabad,7,42
+1011,2026-03-07,Lunch box,Chennai,3,304
+1419,2026-04-24,Earphones,Bengaluru,2,407
+1316,2026-02-04,Lunch box,Bengaluru,1,278
+1447,2026-03-18,Backpack,Kochi,1,836
+1462,2026-03-09,Pen pack,Bengaluru,5,44
+1411,2026-03-25,Geometry box,Bengaluru,2,111
+1172,2026-06-19,Calculator,Chennai,1,665
+1424,2026-03-02,Backpack,Chennai,1,908
+1072,2026-06-20,Pen pack,Hyderabad,3,38
+1122,2026-03-05,Notebook,Pune,2,57
+1073,2026-06-18,Backpack,Pune,1,847
+1556,2026-06-22,Pen pack,Hyderabad,1,41
+1110,2026-03-13,Earphones,Bengaluru,2,456
+1405,2026-06-13,Lunch box,Chennai,6,296
+1086,2026-04-29,Backpack,Chennai,1,967
+1185,2026-05-29,Backpack,Chennai,1,861
+1545,2026-05-03,Pen pack,Pune,5,43
+1022,2026-04-10,Lunch box,Hyderabad,2,297
+1037,2026-03-16,Geometry box,Hyderabad,1,121
+1201,2026-05-21,Pen pack,Bengaluru,2,41
+1108,2026-05-03,Pen pack,Pune,6,37
+1173,2026-01-27,Notebook,Bengaluru,1,58
+1333,2026-04-28,Backpack,Chennai,3,833
+1111,2026-06-17,Pen pack,Kochi,2,37
+1300,2026-06-05,Earphones,Kochi,5,492
+1113,2026-01-10,Pen pack,Pune,7,39
+1083,2026-02-06,Pen pack,Chennai,1,42
+1058,2026-02-22,Notebook,Pune,6,58
+1182,2026-02-09,Earphones,Bengaluru,3,432
+1015,2026-04-17,Geometry box,Pune,1,119
+1169,2026-03-03,Earphones,Kochi,5,444
+1266,2026-03-16,Geometry box,Kochi,2,113
+1310,2026-01-02,Lunch box,Hyderabad,2,311
+1365,2026-03-27,Pen pack,Hyderabad,3,39
+1386,2026-01-13,Pen pack,Kochi,5,39
+1433,2026-04-18,Lunch box,Bengaluru,6,311
+1590,2026-06-27,Lunch box,Pune,6,324
+1005,2026-04-18,Lunch box,Kochi,3,281
+1488,2026-02-01,Geometry box,Hyderabad,3,128
+1573,2026-01-04,Notebook,Bengaluru,7,55
+1027,2026-01-08,Water bottle,Hyderabad,4,253
+1517,2026-03-23,Calculator,Bengaluru,5,639
+1030,2026-05-22,Calculator,Kochi,5,589
+1450,2026-01-10,Geometry box,Pune,5,132
+1391,2026-02-24,Notebook,Chennai,3,64
+1355,2026-01-04,Pen pack,Pune,6,41
+1273,2026-05-13,Water bottle,Hyderabad,2,
+1046,2026-05-28,Geometry box,Pune,4,128
+1233,2026-03-29,Earphones,Hyderabad,5,451
+1313,2026-02-27,Water bottle,Pune,3,274
+1267,2026-04-12,Calculator,Kochi,4,606
+1196,2026-01-24,Notebook,Pune,3,63
+1146,2026-04-09,Pen pack,Kochi,2,37
+1303,2026-03-06,Water bottle,Chennai,3,240
+1534,2026-03-30,Earphones,Bengaluru,3,447
+1124,2026-03-29,Notebook,Bengaluru,6,60
+1079,2026-05-01,Geometry box,Kochi,2,110
+1069,2026-01-06,Geometry box,Hyderabad,1,110
+1308,2026-03-06,Backpack,Pune,3,917
+1276,2026-01-15,Geometry box,Chennai,4,125
+1471,2026-03-06,Geometry box,Kochi,5,114
+1370,2026-04-28,Earphones,Bengaluru,5,489
+1050,2026-06-30,Lunch box,Chennai,2,
+1426,2026-01-02,Lunch box,Chennai,3,
+1068,2026-06-12,Water bottle,Pune,2,252
+1232,2026-04-10,Backpack,Chennai,1,900
+1281,2026-04-08,Water bottle,Pune,3,272
+1449,2026-03-01,Pen pack,Hyderabad,7,42
+1335,2026-05-07,Calculator,Bengaluru,5,619
+1243,2026-05-06,Geometry box,Kochi,3,127
+1028,2026-03-16,Lunch box,Pune,2,278
+1469,2026-02-28,Backpack,Kochi,5,944
+1532,2026-02-25,Water bottle,Kochi,3,243
+1327,2026-02-18,Geometry box,Kochi,4,120
+1359,2026-06-07,Calculator,Bengaluru,3,639
+1367,2026-06-24,Geometry box,Pune,4,129
+1506,2026-06-16,Lunch box,Hyderabad,3,287
+1278,2026-06-18,Calculator,Pune,1,672
+1299,2026-02-06,Pen pack,Bengaluru,1,37
+1536,2026-01-25,Notebook,Chennai,5,62
+1496,2026-02-01,Pen pack,Chennai,5,41
+1181,2026-03-05,Pen pack,Chennai,3,39
+1501,2026-03-10,Calculator,Hyderabad,3,649
+1555,2026-05-02,Backpack,Chennai,5,962
+1600,2026-01-05,Notebook,Chennai,5,59
+1082,2026-02-19,Notebook,Pune,5,64
+1160,2026-04-03,Earphones,Pune,3,455
+1567,2026-06-13,Pen pack,Kochi,4,41
+1188,2026-03-22,Pen pack,Kochi,5,40
+1339,2026-03-17,Water bottle,Hyderabad,2,249
+1376,2026-03-26,Notebook,Bengaluru,2,63
+1347,2026-03-20,Pen pack,Hyderabad,3,42
+1544,2026-01-14,Notebook,Bengaluru,2,58
+1362,2026-02-16,Earphones,Hyderabad,5,431
+1118,2026-04-28,Calculator,Bengaluru,4,623
+1024,2026-04-20,Geometry box,Kochi,1,131
+1389,2026-06-29,Backpack,Bengaluru,4,917
+1272,2026-06-13,Earphones,Hyderabad,3,411
+1067,2026-02-07,Notebook,Kochi,5,66
+1559,2026-06-13,Water bottle,Pune,6,274
+1129,2026-05-01,Earphones,Kochi,1,
+1001,2026-05-11,Water bottle,Kochi,4,247
+1563,2026-03-23,Notebook,Chennai,4,
+1042,2026-04-26,Geometry box,Pune,5,116
+1527,2026-04-18,Earphones,Bengaluru,7,479
+1258,2026-03-14,Lunch box,Pune,3,325
+1404,2026-05-13,Earphones,Chennai,3,471
+1156,2026-01-22,Lunch box,Pune,2,275
+1434,2026-06-27,Earphones,Chennai,7,408
+1458,2026-05-13,Geometry box,Pune,5,108
+1324,2026-01-10,Backpack,Kochi,7,921
+1102,2026-05-29,Geometry box,Bengaluru,4,109
+1097,2026-03-28,Notebook,Kochi,3,61
+1495,2026-01-30,Backpack,Bengaluru,1,909
+1208,2026-01-15,Lunch box,Pune,5,300
+1121,2026-06-24,Notebook,Kochi,5,55
+1587,2026-06-06,Water bottle,Bengaluru,5,249
+1084,2026-04-16,Geometry box,Pune,2,121
+1043,2026-05-27,Backpack,Pune,5,929
+1480,2026-02-09,Lunch box,Pune,3,285
+1355,2026-01-04,Pen pack,Pune,6,41
+1369,2026-06-27,Calculator,Hyderabad,6,714
+1264,2026-04-01,Calculator,Pune,5,693
+1125,2026-06-01,Calculator,Pune,3,689
+1215,2026-03-12,Notebook,Kochi,5,55
+1307,2026-06-28,Geometry box,Kochi,6,124
+1410,2026-01-25,Geometry box,Hyderabad,5,109
+1192,2026-05-22,Calculator,Kochi,1,668
+1051,2026-03-08,Pen pack,Pune,3,38
+1474,2026-02-24,Earphones,Bengaluru,1,471
+1003,2026-06-30,Notebook,Bengaluru,2,65
+1254,2026-02-15,Notebook,Bengaluru,6,59
+1409,2026-04-03,Lunch box,Pune,5,327
+1531,2026-06-25,Earphones,Hyderabad,3,428
+1306,2026-02-26,Pen pack,Pune,5,42
+1438,2026-06-20,Pen pack,Hyderabad,4,43
+1577,2026-03-11,Calculator,Pune,5,599
+1360,2026-04-29,Notebook,Hyderabad,5,57
+1562,2026-03-16,Geometry box,Kochi,3,131
+1586,2026-04-30,Geometry box,Bengaluru,3,125
+1047,2026-02-20,Calculator,Hyderabad,2,657
+1338,2026-03-05,Pen pack,Bengaluru,2,39
+1472,2026-03-17,Backpack,Hyderabad,3,963
+1468,2026-01-04,Calculator,Kochi,3,701
+1153,2026-02-24,Pen pack,Chennai,1,41
+1366,2026-01-16,Calculator,Bengaluru,5,634
+1459,2026-06-05,Backpack,Hyderabad,3,
+1466,2026-04-29,Backpack,Bengaluru,4,888
+1403,2026-03-14,Earphones,Hyderabad,6,442
+1212,2026-05-13,Lunch box,Chennai,5,295
+1313,2026-02-27,Water bottle,Pune,3,274
+1216,2026-06-27,Earphones,Kochi,3,450
+1136,2026-04-15,Geometry box,Chennai,4,128
+1515,2026-04-01,Earphones,Pune,4,436
+1048,2026-02-09,Pen pack,Bengaluru,4,43
+1551,2026-01-15,Calculator,Hyderabad,5,714
+1206,2026-03-11,Water bottle,Kochi,5,273
+1348,2026-05-12,Backpack,Bengaluru,4,901
+1031,2026-02-11,Lunch box,Pune,5,291
+1056,2026-01-22,Notebook,Chennai,1,54
+1321,2026-02-16,Geometry box,Kochi,2,129
+1412,2026-03-16,Water bottle,Hyderabad,4,272
+1085,2026-03-09,Notebook,Hyderabad,1,62
+1291,2026-05-06,Notebook,Pune,2,63
+1290,2026-01-08,Pen pack,Bengaluru,2,39
+1334,2026-04-18,Lunch box,Bengaluru,4,313
+1274,2026-06-14,Water bottle,Hyderabad,4,275
+1088,2026-04-11,Calculator,Kochi,5,
+1286,2026-02-21,Backpack,Bengaluru,7,863
+1394,2026-02-17,Water bottle,Pune,2,267
+1392,2026-05-01,Lunch box,Hyderabad,3,309
+1193,2026-04-06,Lunch box,Chennai,5,314
+1354,2026-03-15,Pen pack,Pune,5,42
+1004,2026-02-18,Lunch box,Kochi,3,329
+1416,2026-04-23,Geometry box,Bengaluru,4,125
+1285,2026-03-14,Lunch box,Bengaluru,5,287
+1275,2026-05-23,Geometry box,Kochi,6,126
+1091,2026-05-18,Water bottle,Pune,5,269
+1071,2026-04-01,Backpack,Bengaluru,3,913
+1253,2026-04-22,Calculator,Bengaluru,3,594
+1265,2026-05-28,Geometry box,Hyderabad,1,121
+1353,2026-03-13,Pen pack,Hyderabad,1,38
+1096,2026-06-01,Pen pack,Bengaluru,5,36
+1557,2026-03-02,Pen pack,Bengaluru,5,40
+1582,2026-06-23,Earphones,Kochi,2,
+1089,2026-06-10,Calculator,Hyderabad,1,
+1581,2026-01-13,Pen pack,Kochi,4,37
+1598,2026-05-20,Earphones,Pune,1,461
+1209,2026-01-30,Notebook,Bengaluru,2,63
+1596,2026-04-03,Pen pack,Kochi,1,40
+1077,2026-06-06,Backpack,Chennai,5,864
+1418,2026-02-20,Geometry box,Bengaluru,4,131
+1314,2026-04-05,Lunch box,Hyderabad,4,270
+1580,2026-04-06,Water bottle,Pune,4,256
+1277,2026-03-05,Calculator,Hyderabad,2,588
+1503,2026-06-03,Geometry box,Pune,2,110
+1078,2026-03-13,Water bottle,Pune,1,265
+1217,2026-02-14,Backpack,Chennai,4,914
+1521,2026-05-17,Lunch box,Chennai,3,279
+1239,2026-02-06,Calculator,Chennai,2,606
+1558,2026-01-27,Water bottle,Bengaluru,5,240
+1044,2026-06-27,Earphones,Pune,4,417
+1550,2026-01-18,Backpack,Chennai,4,838
+1260,2026-02-19,Earphones,Hyderabad,2,415
+1361,2026-03-18,Backpack,Hyderabad,5,868
+1542,2026-02-02,Pen pack,Hyderabad,4,39
+1481,2026-03-19,Pen pack,Pune,3,42
+1331,2026-05-13,Water bottle,Chennai,3,258
+1039,2026-03-06,Geometry box,Bengaluru,5,111
+1283,2026-05-26,Water bottle,Chennai,3,263
+1035,2026-04-22,Water bottle,Pune,5,270
+1295,2026-02-17,Lunch box,Kochi,3,272
+1373,2026-05-01,Backpack,Bengaluru,2,901
+1250,2026-04-24,Notebook,Pune,5,58
+1262,2026-03-28,Notebook,Chennai,6,54
+1597,2026-01-09,Earphones,Pune,3,483
+1345,2026-05-10,Water bottle,Hyderabad,5,273
+1371,2026-02-07,Backpack,Pune,6,918
+1060,2026-05-08,Lunch box,Kochi,2,323
+1149,2026-03-10,Geometry box,Bengaluru,5,117
+1242,2026-06-11,Backpack,Bengaluru,5,980
+1155,2026-02-05,Geometry box,Bengaluru,4,129
+1445,2026-02-13,Earphones,Hyderabad,4,427
+1440,2026-02-27,Geometry box,Bengaluru,5,130
+1378,2026-05-29,Geometry box,Pune,4,116
+1571,2026-01-28,Water bottle,Hyderabad,1,255
+1576,2026-05-16,Lunch box,Chennai,3,328
+1420,2026-05-03,Geometry box,Bengaluru,4,109
+1422,2026-02-19,Earphones,Chennai,1,450
+1288,2026-01-31,Geometry box,Pune,4,132
+1522,2026-02-22,Pen pack,Kochi,6,37
+1199,2026-05-08,Water bottle,Bengaluru,3,251
+1570,2026-06-09,Pen pack,Hyderabad,3,38
+1436,2026-03-25,Geometry box,Bengaluru,4,128
+1270,2026-02-09,Notebook,Chennai,1,56
+1184,2026-01-04,Earphones,Kochi,5,430
+1478,2026-01-11,Earphones,Pune,4,487
+1315,2026-02-22,Water bottle,Kochi,6,238
+1322,2026-02-18,Lunch box,Chennai,4,280
+1107,2026-05-08,Pen pack,Bengaluru,1,37
+1413,2026-04-30,Calculator,Chennai,3,612
+1158,2026-06-28,Earphones,Pune,7,439
+1584,2026-06-15,Notebook,Kochi,3,61
+1325,2026-01-21,Earphones,Pune,3,448
+1486,2026-04-30,Geometry box,Chennai,2,119
+1292,2026-04-08,Pen pack,Kochi,5,39
+1341,2026-04-23,Lunch box,Hyderabad,2,282
+1453,2026-06-19,Calculator,Kochi,1,588
+1513,2026-02-17,Pen pack,Pune,1,41
+1482,2026-01-02,Earphones,Bengaluru,3,492
+1402,2026-04-12,Notebook,Chennai,3,56
+1399,2026-05-22,Geometry box,Kochi,2,120
+1135,2026-04-06,Pen pack,Chennai,4,42
+1170,2026-04-02,Backpack,Kochi,4,962
+1033,2026-03-06,Calculator,Pune,1,709
+1106,2026-06-26,Notebook,Bengaluru,1,58
+1271,2026-03-21,Pen pack,Bengaluru,4,43
+1098,2026-04-10,Earphones,Bengaluru,2,410
+1363,2026-06-23,Notebook,Hyderabad,2,65
+1523,2026-04-18,Pen pack,Kochi,4,40
+1546,2026-01-21,Water bottle,Pune,3,261
+1222,2026-03-30,Notebook,Bengaluru,5,65
+1001,2026-05-11,Water bottle,Kochi,4,247
+1467,2026-06-03,Calculator,Kochi,1,634
+1094,2026-05-03,Calculator,Bengaluru,7,689
+1346,2026-05-14,Water bottle,Bengaluru,3,
+1401,2026-02-23,Water bottle,Kochi,1,232
+1475,2026-03-30,Pen pack,Chennai,4,41
+1017,2026-05-03,Earphones,Hyderabad,3,477
+1509,2026-05-21,Notebook,Bengaluru,1,
+1224,2026-03-24,Calculator,Bengaluru,1,654
+1100,2026-01-01,Water bottle,Hyderabad,3,227
+1120,2026-06-29,Earphones,Pune,4,434
+1289,2026-05-05,Backpack,Chennai,1,
+1210,2026-05-08,Pen pack,Bengaluru,5,37
+1589,2026-03-10,Notebook,Kochi,4,63
+1301,2026-05-28,Earphones,Kochi,1,407
+1245,2026-02-07,Backpack,Pune,4,966
+1328,2026-05-02,Water bottle,Hyderabad,7,260
+1197,2026-04-16,Earphones,Hyderabad,5,485
+1043,2026-05-27,Backpack,Pune,5,929
+1190,2026-04-07,Calculator,Hyderabad,1,
+1375,2026-03-21,Water bottle,Pune,3,231
+1081,2026-05-28,Lunch box,Pune,1,
+1247,2026-01-05,Calculator,Pune,4,
+1038,2026-04-15,Pen pack,Chennai,2,40
+1059,2026-05-08,Geometry box,Bengaluru,1,111
+1372,2026-01-30,Water bottle,Pune,3,226
+1090,2026-01-14,Water bottle,Kochi,3,266
+1541,2026-06-02,Geometry box,Chennai,2,124
+1502,2026-06-27,Notebook,Bengaluru,7,57
+1451,2026-01-11,Pen pack,Pune,7,40
+1323,2026-02-12,Backpack,Chennai,5,840
+1012,2026-01-31,Water bottle,Kochi,4,230
+1529,2026-01-01,Backpack,Bengaluru,3,913
+1126,2026-02-01,Calculator,Pune,4,652
+1203,2026-04-09,Notebook,Chennai,3,55
+1202,2026-03-11,Geometry box,Kochi,4,124
+1063,2026-05-22,Pen pack,Pune,3,42
+1148,2026-02-13,Calculator,Kochi,5,600
+1511,2026-01-17,Notebook,Hyderabad,7,64
+1189,2026-06-09,Geometry box,Kochi,5,
+1119,2026-01-29,Notebook,Bengaluru,4,64
+1552,2026-06-28,Notebook,Hyderabad,5,59
+1591,2026-04-19,Backpack,Kochi,5,815
+1568,2026-06-19,Water bottle,Hyderabad,4,243
+1439,2026-02-09,Calculator,Bengaluru,4,628
+1025,2026-06-18,Geometry box,Pune,2,110
+1374,2026-06-19,Water bottle,Bengaluru,3,242
+1382,2026-01-06,Pen pack,Chennai,2,43
+1052,2026-02-17,Calculator,Pune,4,652
+1141,2026-05-14,Earphones,Bengaluru,5,472
+1183,2026-01-22,Pen pack,Pune,4,41
+1312,2026-02-07,Earphones,Kochi,6,478
+1599,2026-03-11,Calculator,Bengaluru,3,
+1464,2026-03-02,Backpack,Chennai,1,975
+1204,2026-03-08,Lunch box,Bengaluru,3,329
+1178,2026-03-17,Calculator,Hyderabad,5,635
+1566,2026-04-13,Earphones,Pune,3,423
+1499,2026-06-25,Pen pack,Bengaluru,3,38
+1507,2026-06-15,Backpack,Chennai,1,955
+1144,2026-05-31,Lunch box,Bengaluru,3,326
+1493,2026-02-14,Backpack,Pune,5,935
+1593,2026-01-04,Notebook,Bengaluru,3,59
+1337,2026-01-21,Water bottle,Chennai,3,229
+1381,2026-01-22,Geometry box,Hyderabad,5,123
+1293,2026-03-21,Pen pack,Bengaluru,5,39
+1115,2026-04-11,Pen pack,Pune,4,37
+1163,2026-03-26,Lunch box,Kochi,4,325
+1489,2026-04-01,Lunch box,Kochi,3,288
+1229,2026-06-27,Calculator,Pune,5,640
+1461,2026-01-31,Earphones,Hyderabad,4,488
+1171,2026-02-01,Pen pack,Hyderabad,4,36
+1498,2026-02-01,Lunch box,Hyderabad,5,288
+1428,2026-04-10,Calculator,Pune,2,601
+1305,2026-02-21,Backpack,Hyderabad,5,951
+1249,2026-03-29,Notebook,Pune,7,58
+1057,2026-01-12,Backpack,Kochi,2,834
+1259,2026-03-13,Backpack,Hyderabad,4,900
+1446,2026-01-02,Geometry box,Pune,2,128
+1018,2026-06-25,Backpack,Pune,3,873
+1318,2026-01-30,Earphones,Kochi,2,428
+1150,2026-06-22,Backpack,Bengaluru,5,870
+1229,2026-06-27,Calculator,Pune,5,640
+1180,2026-02-27,Pen pack,Pune,5,43
+1246,2026-05-31,Notebook,Bengaluru,6,64
+1166,2026-05-25,Water bottle,Hyderabad,4,265
+1448,2026-01-12,Water bottle,Bengaluru,2,263
+1296,2026-04-14,Backpack,Pune,1,929
+1490,2026-03-06,Pen pack,Hyderabad,3,41
+1387,2026-05-03,Lunch box,Kochi,7,314
+1302,2026-02-04,Water bottle,Kochi,2,272
+1013,2026-02-17,Notebook,Pune,3,58
+1128,2026-01-10,Water bottle,Chennai,5,274
+1240,2026-03-17,Calculator,Pune,3,687
+1408,2026-05-27,Geometry box,Bengaluru,4,126
+1574,2026-05-31,Lunch box,Kochi,3,300
+1592,2026-05-13,Lunch box,Kochi,4,317
+1528,2026-03-26,Calculator,Pune,1,691
+1008,2026-05-02,Water bottle,Hyderabad,4,257
+1340,2026-01-07,Water bottle,Pune,1,253
+1349,2026-04-05,Earphones,Bengaluru,5,408
+1406,2026-03-31,Geometry box,Pune,4,126
+1554,2026-03-10,Geometry box,Chennai,1,128
+1211,2026-03-08,Water bottle,Kochi,4,272
+1101,2026-04-08,Calculator,Pune,1,632
+1356,2026-01-26,Geometry box,Kochi,4,116
+1168,2026-01-13,Notebook,Hyderabad,4,58
+1398,2026-03-15,Notebook,Hyderabad,6,57
+1352,2026-03-16,Calculator,Hyderabad,1,677
+1377,2026-05-27,Geometry box,Hyderabad,4,124
+1123,2026-05-28,Water bottle,Hyderabad,3,233
+1530,2026-03-23,Lunch box,Chennai,3,286
+1134,2026-06-18,Geometry box,Chennai,2,111
+1009,2026-03-14,Water bottle,Hyderabad,6,273
+1142,2026-03-15,Backpack,Pune,6,
+1094,2026-05-03,Calculator,Bengaluru,7,689
+1473,2026-04-27,Geometry box,Kochi,4,122
+1485,2026-04-22,Lunch box,Pune,5,
+1279,2026-03-24,Geometry box,Pune,2,120
+1213,2026-03-02,Lunch box,Hyderabad,3,278
+1297,2026-03-18,Geometry box,Bengaluru,4,125
+1588,2026-02-17,Notebook,Hyderabad,2,59
+1070,2026-04-04,Geometry box,Hyderabad,6,110
+1357,2026-01-10,Pen pack,Pune,5,38
+1200,2026-02-06,Geometry box,Bengaluru,5,132
+1138,2026-04-23,Notebook,Hyderabad,2,57
+1508,2026-02-16,Earphones,Bengaluru,5,411
+1435,2026-05-08,Lunch box,Chennai,3,314
+1535,2026-02-27,Water bottle,Hyderabad,2,242
+1237,2026-03-20,Backpack,Bengaluru,3,855
+1443,2026-01-10,Earphones,Pune,4,428
+1518,2026-06-29,Earphones,Hyderabad,2,431
+1519,2026-03-01,Backpack,Hyderabad,3,856
+1457,2026-04-11,Calculator,Bengaluru,7,702
+1036,2026-02-25,Earphones,Chennai,1,467
+1248,2026-02-11,Water bottle,Bengaluru,5,227
+1152,2026-02-20,Backpack,Kochi,2,968
+1112,2026-01-08,Notebook,Pune,2,59
+1014,2026-05-28,Pen pack,Chennai,3,38
+1064,2026-02-20,Water bottle,Chennai,4,245
+1421,2026-02-04,Lunch box,Chennai,3,276
+1220,2026-06-14,Geometry box,Hyderabad,3,122
+1074,2026-06-14,Water bottle,Hyderabad,4,249
+1460,2026-01-05,Earphones,Pune,2,458
+1477,2026-01-27,Earphones,Hyderabad,5,438
+1103,2026-03-01,Lunch box,Chennai,5,293
+1317,2026-02-10,Earphones,Pune,5,423
+1055,2026-04-26,Calculator,Kochi,7,654
+1456,2026-03-15,Notebook,Chennai,6,54
+1167,2026-03-01,Lunch box,Kochi,6,312
+1336,2026-05-22,Pen pack,Kochi,1,39
+1538,2026-01-29,Geometry box,Kochi,3,131
+1076,2026-01-28,Notebook,Pune,1,56
+1065,2026-01-09,Pen pack,Chennai,2,
+1177,2026-03-21,Notebook,Pune,5,60
+1463,2026-05-02,Pen pack,Kochi,3,37
+1564,2026-05-18,Pen pack,Chennai,5,42
+1154,2026-06-19,Pen pack,Chennai,4,41
+1268,2026-03-17,Calculator,Bengaluru,3,634
+1010,2026-06-25,Water bottle,Pune,1,273
+1400,2026-03-23,Geometry box,Hyderabad,2,113
+1537,2026-06-03,Notebook,Hyderabad,3,64
+1491,2026-06-05,Pen pack,Kochi,3,43
+1216,2026-06-27,Earphones,Kochi,3,450
+1432,2026-03-12,Backpack,Hyderabad,1,882
+1388,2026-01-23,Pen pack,Chennai,5,37
+1130,2026-06-15,Notebook,Hyderabad,5,63
+1549,2026-02-06,Geometry box,Pune,5,123
+1280,2026-05-03,Lunch box,Hyderabad,6,309
+1543,2026-05-14,Lunch box,Kochi,1,291
+1494,2026-01-08,Geometry box,Chennai,1,
+1415,2026-01-11,Calculator,Chennai,6,607
+1384,2026-01-27,Geometry box,Hyderabad,4,117
+1019,2026-06-23,Lunch box,Pune,3,277
+1062,2026-03-05,Water bottle,Kochi,1,245
+1595,2026-02-28,Lunch box,Hyderabad,6,314
+1226,2026-04-18,Water bottle,Bengaluru,3,
+1442,2026-02-02,Calculator,Bengaluru,2,592
+1539,2026-03-08,Geometry box,Pune,3,125
+1114,2026-06-11,Water bottle,Hyderabad,4,227
+1117,2026-06-20,Geometry box,Chennai,7,122
+1311,2026-01-30,Pen pack,Pune,4,37
+1516,2026-04-09,Calculator,Pune,1,
+1269,2026-05-05,Notebook,Hyderabad,3,54
+1514,2026-06-09,Lunch box,Pune,2,313
+1417,2026-05-28,Geometry box,Hyderabad,2,114
+1029,2026-06-14,Notebook,Chennai,3,57
+1159,2026-06-14,Lunch box,Chennai,4,
+1032,2026-01-10,Calculator,Hyderabad,4,663
+1207,2026-01-09,Water bottle,Hyderabad,2,267
+1255,2026-04-10,Calculator,Kochi,4,591
+1002,2026-06-20,Pen pack,Hyderabad,6,42
+1547,2026-01-10,Geometry box,Bengaluru,5,113
+1454,2026-03-15,Backpack,Kochi,4,942
+1230,2026-01-27,Backpack,Pune,2,920
+1263,2026-02-26,Water bottle,Pune,1,228
+1429,2026-02-07,Lunch box,Pune,4,318
+1572,2026-02-20,Lunch box,Hyderabad,2,299
+1187,2026-06-11,Notebook,Bengaluru,1,63
+1218,2026-02-22,Pen pack,Kochi,6,43
+1194,2026-02-28,Notebook,Kochi,6,57
+1186,2026-03-11,Lunch box,Kochi,5,299
+1162,2026-02-26,Lunch box,Bengaluru,1,295
+1227,2026-04-26,Geometry box,Bengaluru,7,112
+1176,2026-02-15,Calculator,Chennai,3,587
+1309,2026-05-13,Pen pack,Kochi,5,37
+1512,2026-02-11,Earphones,Chennai,4,476
+1147,2026-03-22,Geometry box,Pune,3,130
+1236,2026-03-25,Notebook,Pune,3,57
+1026,2026-05-20,Pen pack,Pune,5,40
+1109,2026-03-23,Calculator,Chennai,5,699
+1241,2026-02-19,Water bottle,Bengaluru,5,271
+1578,2026-06-03,Notebook,Bengaluru,5,57
+1284,2026-06-15,Lunch box,Pune,2,318
+1066,2026-06-27,Lunch box,Chennai,6,324
+1053,2026-02-21,Notebook,Bengaluru,3,58
+1594,2026-01-23,Earphones,Chennai,2,422
+1214,2026-01-10,Earphones,Pune,6,482
+1054,2026-06-29,Geometry box,Pune,4,130
+1045,2026-01-07,Calculator,Chennai,2,683
+1179,2026-01-21,Lunch box,Kochi,3,294
+1368,2026-01-31,Earphones,Hyderabad,3,456
+1548,2026-05-25,Water bottle,Kochi,3,251
+1437,2026-06-26,Pen pack,Pune,1,42
+1257,2026-03-09,Notebook,Kochi,3,65
+1219,2026-01-13,Earphones,Pune,4,481
+1452,2026-05-31,Geometry box,Kochi,3,129
+1105,2026-03-24,Water bottle,Chennai,1,250
+1526,2026-01-04,Earphones,Chennai,3,413
+1161,2026-05-09,Lunch box,Bengaluru,5,308
+1342,2026-04-05,Earphones,Kochi,6,454
+1244,2026-04-06,Notebook,Kochi,1,56
+1087,2026-01-19,Backpack,Chennai,1,982
+1441,2026-02-02,Notebook,Hyderabad,4,59
+1205,2026-03-11,Pen pack,Hyderabad,3,42
+1476,2026-01-07,Earphones,Chennai,5,450
+1034,2026-02-12,Pen pack,Hyderabad,5,39
+1510,2026-03-28,Water bottle,Pune,5,253
+1140,2026-03-21,Backpack,Hyderabad,4,895
+1256,2026-05-13,Lunch box,Kochi,1,299
+1061,2026-05-06,Backpack,Pune,1,934
+1343,2026-05-02,Notebook,Bengaluru,4,61
+1565,2026-05-17,Geometry box,Bengaluru,4,127
+1164,2026-03-22,Notebook,Chennai,6,65
+1480,2026-02-09,Lunch box,Pune,3,285
+1225,2026-04-02,Backpack,Pune,5,982
+1252,2026-05-30,Notebook,Chennai,7,64
+1151,2026-06-04,Earphones,Kochi,5,
+1020,2026-05-08,Backpack,Chennai,4,
+1407,2026-01-29,Notebook,Kochi,1,56
+1553,2026-04-02,Geometry box,Bengaluru,1,131
+1080,2026-03-04,Earphones,Kochi,4,472
+1235,2026-02-20,Backpack,Hyderabad,3,867
+1195,2026-06-07,Pen pack,Pune,7,40
+1397,2026-02-04,Earphones,Hyderabad,4,409
+1525,2026-01-10,Pen pack,Pune,6,41
+1137,2026-03-28,Backpack,Chennai,6,869
+1423,2026-03-20,Water bottle,Kochi,3,243
+1175,2026-03-08,Backpack,Kochi,7,854
+1127,2026-05-28,Lunch box,Chennai,3,327
+1143,2026-04-11,Notebook,Pune,4,63
+1364,2026-03-27,Calculator,Pune,2,681
+1282,2026-05-10,Pen pack,Bengaluru,3,37
+1075,2026-02-18,Water bottle,Pune,5,232
+1358,2026-02-12,Earphones,Hyderabad,3,418
+1505,2026-04-17,Pen pack,Pune,4,37
+1198,2026-03-27,Calculator,Pune,4,596
+1319,2026-06-16,Backpack,Hyderabad,5,887
+1579,2026-02-02,Earphones,Hyderabad,2,469
+1533,2026-06-26,Water bottle,Chennai,3,269
+1132,2026-03-15,Earphones,Bengaluru,5,444
+1430,2026-02-13,Water bottle,Chennai,1,263
+1006,2026-03-05,Geometry box,Hyderabad,3,114
+1041,2026-05-26,Backpack,Chennai,1,929
+1326,2026-01-14,Calculator,Chennai,2,597
+1385,2026-03-14,Earphones,Chennai,6,435
+1583,2026-01-29,Calculator,Chennai,2,683
+1092,2026-02-26,Calculator,Chennai,5,593
+1131,2026-06-10,Notebook,Bengaluru,2,64
+1329,2026-01-17,Notebook,Hyderabad,3,62
+1395,2026-03-28,Pen pack,Bengaluru,4,41
+1560,2026-01-07,Lunch box,Kochi,1,299
+1261,2026-01-25,Geometry box,Chennai,5,122
+1023,2026-02-23,Lunch box,Hyderabad,4,309
+1379,2026-04-05,Calculator,Bengaluru,6,676
+1005,2026-04-18,Lunch box,Kochi,3,281
+1431,2026-04-13,Calculator,Hyderabad,1,647
+1479,2026-02-04,Geometry box,Chennai,1,114
+1524,2026-06-24,Calculator,Pune,1,
+1484,2026-06-19,Backpack,Bengaluru,5,981
+1116,2026-06-04,Lunch box,Hyderabad,3,324
+1390,2026-01-24,Earphones,Chennai,4,414
+1396,2026-01-12,Water bottle,Bengaluru,1,269
+1569,2026-06-07,Calculator,Kochi,4,634
+1251,2026-03-04,Water bottle,Kochi,5,256
+1032,2026-01-10,Calculator,Hyderabad,4,663
+1465,2026-01-27,Lunch box,Pune,4,285
+1487,2026-01-30,Backpack,Bengaluru,2,942
+1380,2026-06-24,Earphones,Bengaluru,4,469
+1228,2026-05-04,Notebook,Hyderabad,1,55
+1383,2026-02-09,Water bottle,Pune,2,275
+1139,2026-05-28,Lunch box,Hyderabad,3,282
+1221,2026-05-21,Water bottle,Kochi,1,238
+1093,2026-06-01,Notebook,Pune,4,54
+1049,2026-06-03,Earphones,Chennai,4,451
+1444,2026-04-27,Pen pack,Chennai,1,37
+1223,2026-03-07,Backpack,Chennai,4,815
+1238,2026-01-02,Pen pack,Chennai,3,41
