@@ -1,10 +1,11 @@
 # Day 1: From spreadsheet to Python
 
-What I built: ...
+What I built: A Python script to read and inspect a sales dataset using Pandas.
 
-What it printed: ...
+What it printed: 612 rows, 6 columns, the first 5 rows, column data types, 8 unique products and 5 cities.
 
-What I learned: ...
+
+What I learned: How to read CSV files and inspect data using Python. The numeric columns are order_id, qty and price. The text columns are date, product and city.
 
 ![output](output_day1.png)
 
