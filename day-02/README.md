@@ -4,7 +4,7 @@ What I built: A Python script using Pandas to remove duplicate rows, fill missin
 
 What it printed: Started with 612 rows, removed 12 duplicates, filled 30 missing prices and retained 600 rows. Total revenue was Rs 674,664.
 
-What I learned: How to clean data and handle missing values using Python. 
+What I learned: How to clean data and handle missing values using Python.I learned that using the median price of the same product helps fill missing prices accurately without being affected too much by extreme values. 
 
 ![output](output_day2.png)
 
