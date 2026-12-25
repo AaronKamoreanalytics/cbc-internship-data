@@ -1,10 +1,10 @@
 # Day 2: Cleaning data
 
-What I built: ...
+What I built: A Python script using Pandas to remove duplicate rows, fill missing prices, convert dates, calculate revenue and save a cleaned CSV file.
 
-What it printed: ...
+What it printed: Started with 612 rows, removed 12 duplicates, filled 30 missing prices and retained 600 rows. Total revenue was Rs 674,664.
 
-What I learned: ...
+What I learned: How to clean data and handle missing values using Python. 
 
 ![output](output_day2.png)
 
