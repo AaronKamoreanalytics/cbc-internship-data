@@ -1,10 +1,10 @@
 # Day 3: SQL basics with SQLite
 
-What I built: ...
+What I built: Python script that uses SQLite and SQL queries to analyse cleaned sales data.
 
-What it printed: ...
+What it printed:600 orders, the top 5 products by revenue and 27 orders in Chennai with a quantity of 5 or more. Backpack generated the highest revenue of Rs 213,932.
 
-What I learned: ...
+What I learned: How to use SELECT, WHERE, GROUP BY, ORDER BY and LIMIT to retrieve, filter, group and sort data
 
 ![output](output_day3.png)
 
